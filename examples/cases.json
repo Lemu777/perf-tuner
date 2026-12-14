@@ -1,0 +1,5 @@
+[
+  {"name": "primes_12000", "argv": ["primes", "12000"], "stdin": ""},
+  {"name": "search_20k", "argv": ["search", "20000"], "stdin": ""},
+  {"name": "fib_30", "argv": ["fib", "30"], "stdin": ""}
+]
